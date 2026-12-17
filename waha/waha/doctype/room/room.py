@@ -23,6 +23,10 @@ class Room(Document):
 		update_total_rooms(self.building)
 
 
+def has_active_agreement(room):
+	return bool(frappe.db.exists("Rental Agreement", {"room": room, "docstatus": 1, "status": "Active"}))
+
+
 def validate_room_in_building(room, building):
 	"""Used by DocTypes that have a building and an optional room (Maintenance, Expense)."""
 	if room and frappe.db.get_value("Room", room, "building") != building:

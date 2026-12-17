@@ -19,7 +19,9 @@
   "column_break_terms",
   "monthly_rent",
   "security_deposit",
-  "amended_from"
+  "amended_from",
+  "renewed_from",
+  "termination_date"
  ],
  "fields": [
   {
@@ -39,7 +41,7 @@
    "read_only": 1
   },
   {
-   "description": "Only Available rooms are offered.",
+   "description": "Only Available or Reserved rooms are offered.",
    "fieldname": "room",
    "fieldtype": "Link",
    "in_list_view": 1,
@@ -131,6 +133,24 @@
    "print_hide": 1,
    "read_only": 1,
    "search_index": 1
+  },
+  {
+   "description": "Set by the Renew button. The previous agreement is marked Expired when this one is submitted.",
+   "fieldname": "renewed_from",
+   "fieldtype": "Link",
+   "label": "Renewed From",
+   "no_copy": 1,
+   "options": "Rental Agreement",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "depends_on": "termination_date",
+   "fieldname": "termination_date",
+   "fieldtype": "Date",
+   "label": "Termination Date",
+   "no_copy": 1,
+   "read_only": 1
   }
  ],
  "index_web_pages_for_search": 0,

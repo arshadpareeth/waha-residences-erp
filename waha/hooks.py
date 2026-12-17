@@ -263,3 +263,9 @@ app_license = "mit"
 fixtures = [
 	{"dt": "Role", "filters": [["name", "in", ["Waha Owner", "Waha Property Manager"]]]},
 ]
+
+# Scheduled Tasks
+# ---------------
+scheduler_events = {
+	"daily": ["waha.tasks.daily"],
+}
