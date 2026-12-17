@@ -66,7 +66,13 @@
   }
  ],
  "index_web_pages_for_search": 0,
- "links": [],
+ "links": [
+  {
+   "group": "Property",
+   "link_doctype": "Room",
+   "link_fieldname": "building"
+  }
+ ],
  "modified": "2026-12-17 21:00:00.000000",
  "modified_by": "Administrator",
  "module": "Waha",
