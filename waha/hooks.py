@@ -269,3 +269,13 @@ fixtures = [
 scheduler_events = {
 	"daily": ["waha.tasks.daily"],
 }
+
+# Permissions
+# -----------
+# Tenant has no building field, so it gets its own row-level rule (see waha/permissions.py).
+permission_query_conditions = {
+	"Tenant": "waha.permissions.tenant_query_conditions",
+}
+has_permission = {
+	"Tenant": "waha.permissions.tenant_has_permission",
+}

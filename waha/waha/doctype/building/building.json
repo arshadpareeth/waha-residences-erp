@@ -38,6 +38,7 @@
    "fieldtype": "Column Break"
   },
   {
+   "description": "Changing the manager moves access to this building to the new manager automatically.",
    "fieldname": "property_manager",
    "fieldtype": "Link",
    "in_list_view": 1,
@@ -117,7 +118,8 @@
    "print": 1,
    "read": 1,
    "report": 1,
-   "role": "Waha Owner"
+   "role": "Waha Owner",
+   "write": 1
   },
   {
    "print": 1,

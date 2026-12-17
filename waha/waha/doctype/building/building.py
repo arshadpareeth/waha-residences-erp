@@ -3,10 +3,34 @@
 
 import frappe
 from frappe.model.document import Document
+from frappe.permissions import add_user_permission
 
 
 class Building(Document):
-	pass
+	def on_update(self):
+		if self.has_value_changed("property_manager"):
+			self.sync_manager_permission()
+
+	def sync_manager_permission(self):
+		"""Access control: the assigned manager gets a User Permission on this building.
+
+		A User Permission on Building restricts every DocType that links to Building
+		(Room, Rental Agreement, Rent Payment, Maintenance Request, Expense) for that user,
+		in list views, reports, links and the REST API, because Frappe enforces it on the server.
+		"""
+		before = self.get_doc_before_save()
+		old_manager = before.property_manager if before else None
+
+		old_permission = frappe.db.get_value(
+			"User Permission", {"user": old_manager, "allow": "Building", "for_value": self.name}
+		)
+		if old_manager and old_permission:
+			# ignore_permissions: the owner may reassign buildings but has no
+			# permission to manage User Permission records directly.
+			frappe.delete_doc("User Permission", old_permission, ignore_permissions=True)
+
+		if self.property_manager:
+			add_user_permission("Building", self.name, self.property_manager, ignore_permissions=True)
 
 
 def update_total_rooms(building):
