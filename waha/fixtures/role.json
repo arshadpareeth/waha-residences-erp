@@ -1,0 +1,14 @@
+[
+ {
+  "desk_access": 1,
+  "doctype": "Role",
+  "name": "Waha Owner",
+  "role_name": "Waha Owner"
+ },
+ {
+  "desk_access": 1,
+  "doctype": "Role",
+  "name": "Waha Property Manager",
+  "role_name": "Waha Property Manager"
+ }
+]
