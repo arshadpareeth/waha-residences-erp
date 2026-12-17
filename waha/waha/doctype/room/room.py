@@ -21,3 +21,9 @@ class Room(Document):
 
 	def after_delete(self):
 		update_total_rooms(self.building)
+
+
+def validate_room_in_building(room, building):
+	"""Used by DocTypes that have a building and an optional room (Maintenance, Expense)."""
+	if room and frappe.db.get_value("Room", room, "building") != building:
+		frappe.throw(_("Room {0} does not belong to Building {1}.").format(room, building))

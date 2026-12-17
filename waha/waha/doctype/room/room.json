@@ -86,6 +86,11 @@
    "group": "Tenancy",
    "link_doctype": "Rent Payment",
    "link_fieldname": "room"
+  },
+  {
+   "group": "Operations",
+   "link_doctype": "Maintenance Request",
+   "link_fieldname": "room"
   }
  ],
  "modified": "2026-12-17 21:10:00.000000",
