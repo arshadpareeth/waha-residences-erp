@@ -62,6 +62,11 @@
    "group": "Tenancy",
    "link_doctype": "Rental Agreement",
    "link_fieldname": "tenant"
+  },
+  {
+   "group": "Tenancy",
+   "link_doctype": "Rent Payment",
+   "link_fieldname": "tenant"
   }
  ],
  "modified": "2026-12-17 21:20:00.000000",
