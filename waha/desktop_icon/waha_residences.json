@@ -1,6 +1,7 @@
 {
  "app": "waha",
- "creation": "2026-12-17 23:30:00.000000",
+ "bg_color": "blue",
+ "creation": "2026-12-17 23:30:00",
  "docstatus": 0,
  "doctype": "Desktop Icon",
  "hidden": 0,
@@ -10,7 +11,7 @@
  "label": "Waha Residences",
  "link_to": "Waha Residences",
  "link_type": "Workspace Sidebar",
- "modified": "2026-12-17 23:30:00.000000",
+ "modified": "2026-12-17 22:02:44.386539",
  "modified_by": "Administrator",
  "name": "Waha Residences",
  "owner": "Administrator",

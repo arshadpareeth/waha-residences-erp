@@ -61,7 +61,7 @@ MAINTENANCE_ISSUES = [
 	"AC not cooling", "Water leak in bathroom", "Kitchen sink blocked", "Electrical socket not working",
 	"Door lock broken", "Water heater not working", "Ceiling paint peeling", "Window does not close",
 ]
-MONTHLY_EXPENSES = {"Utilities": 38000, "Cleaning": 14000, "Security": 18000, "Staff Salaries": 42000}
+MONTHLY_EXPENSES = {"Utilities": 160000, "Cleaning": 60000, "Security": 75000, "Staff Salaries": 190000}
 
 
 def create():
