@@ -1,0 +1,31 @@
+{
+ "chart_name": "Occupancy by Building",
+ "chart_type": "Custom",
+ "creation": "2026-12-18 00:30:00.000000",
+ "custom_options": "{\"colors\": [\"#16a34a\"]}",
+ "docstatus": 0,
+ "doctype": "Dashboard Chart",
+ "dynamic_filters_json": "{}",
+ "filters_json": "{}",
+ "idx": 0,
+ "is_public": 1,
+ "is_standard": 1,
+ "modified": "2026-12-18 00:45:00.000000",
+ "modified_by": "Administrator",
+ "module": "Waha",
+ "name": "Occupancy by Building",
+ "number_of_groups": 0,
+ "owner": "Administrator",
+ "roles": [
+  {
+   "role": "Waha Owner"
+  },
+  {
+   "role": "Waha Property Manager"
+  }
+ ],
+ "source": "Occupancy by Building",
+ "timeseries": 0,
+ "type": "Bar",
+ "y_axis": []
+}

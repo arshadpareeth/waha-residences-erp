@@ -89,6 +89,9 @@ def clear_existing_data():
 	for doctype in WAHA_DOCTYPES:
 		frappe.db.delete(doctype)
 	frappe.db.delete("User Permission", {"allow": "Building"})
+	# A raw delete does not clear Frappe's cache; without this, add_user_permission() would
+	# find the old (deleted) permissions in the cache and skip creating the new ones.
+	frappe.cache.delete_value("user_permissions")
 	# Restart numbering (TEN-00001, RA-2026-00001, ...)
 	for prefix in ("TEN-", "RA-", "PAY-", "MR-", "EXP-"):
 		frappe.db.sql("delete from `tabSeries` where name like %s", prefix + "%")

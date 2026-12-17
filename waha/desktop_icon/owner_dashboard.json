@@ -1,0 +1,27 @@
+{
+ "app": "waha",
+ "creation": "2026-12-18 00:30:00.000000",
+ "docstatus": 0,
+ "doctype": "Desktop Icon",
+ "hidden": 0,
+ "icon": "layout-dashboard",
+ "icon_type": "Link",
+ "idx": 1,
+ "label": "Owner Dashboard",
+ "link_to": "Owner Dashboard",
+ "link_type": "Workspace Sidebar",
+ "modified": "2026-12-18 00:30:00.000000",
+ "modified_by": "Administrator",
+ "name": "Owner Dashboard",
+ "owner": "Administrator",
+ "restrict_removal": 0,
+ "roles": [
+  {
+   "role": "Waha Owner"
+  },
+  {
+   "role": "System Manager"
+  }
+ ],
+ "standard": 1
+}

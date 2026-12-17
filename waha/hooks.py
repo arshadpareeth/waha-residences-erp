@@ -279,3 +279,6 @@ permission_query_conditions = {
 has_permission = {
 	"Tenant": "waha.permissions.tenant_has_permission",
 }
+
+# Dashboard records shipped as files in waha/waha/<doctype>/ and created on `bench migrate`
+importable_doctypes = ["Number Card", "Dashboard Chart", "Dashboard"]

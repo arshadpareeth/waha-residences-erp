@@ -1,0 +1,22 @@
+{
+ "aggregate_function_based_on": "monthly_rent",
+ "color": "#2563eb",
+ "creation": "2026-12-18 00:30:00.000000",
+ "docstatus": 0,
+ "doctype": "Number Card",
+ "document_type": "Rental Agreement",
+ "dynamic_filters_json": "[]",
+ "filters_json": "[[\"Rental Agreement\", \"docstatus\", \"=\", \"1\", false], [\"Rental Agreement\", \"status\", \"=\", \"Active\", false]]",
+ "function": "Sum",
+ "idx": 0,
+ "is_public": 1,
+ "is_standard": 1,
+ "label": "Expected Monthly Rent",
+ "modified": "2026-12-18 00:30:00.000000",
+ "modified_by": "Administrator",
+ "module": "Waha",
+ "name": "Expected Monthly Rent",
+ "owner": "Administrator",
+ "show_percentage_stats": 0,
+ "type": "Document Type"
+}

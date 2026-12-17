@@ -1,0 +1,62 @@
+{
+ "cards": [
+  {
+   "card": "Total Buildings"
+  },
+  {
+   "card": "Total Rooms"
+  },
+  {
+   "card": "Occupied Rooms"
+  },
+  {
+   "card": "Vacant Rooms"
+  },
+  {
+   "card": "Occupancy Rate"
+  },
+  {
+   "card": "Expected Monthly Rent"
+  },
+  {
+   "card": "Collected This Month"
+  },
+  {
+   "card": "Overdue Rent"
+  },
+  {
+   "card": "Expenses This Month"
+  },
+  {
+   "card": "Estimated Profit This Month"
+  },
+  {
+   "card": "Expiring in 30 Days"
+  },
+  {
+   "card": "Open Maintenance"
+  }
+ ],
+ "charts": [
+  {
+   "chart": "Occupancy by Building",
+   "width": "Half"
+  },
+  {
+   "chart": "Income vs Expenses by Building",
+   "width": "Half"
+  }
+ ],
+ "creation": "2026-12-18 00:30:00.000000",
+ "dashboard_name": "Owner Dashboard",
+ "docstatus": 0,
+ "doctype": "Dashboard",
+ "idx": 0,
+ "is_default": 0,
+ "is_standard": 1,
+ "modified": "2026-12-18 00:30:00.000000",
+ "modified_by": "Administrator",
+ "module": "Waha",
+ "name": "Owner Dashboard",
+ "owner": "Administrator"
+}

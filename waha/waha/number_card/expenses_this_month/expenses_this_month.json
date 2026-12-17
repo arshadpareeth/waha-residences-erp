@@ -1,0 +1,22 @@
+{
+ "aggregate_function_based_on": "amount",
+ "color": "#f59e0b",
+ "creation": "2026-12-18 00:30:00.000000",
+ "docstatus": 0,
+ "doctype": "Number Card",
+ "document_type": "Expense",
+ "dynamic_filters_json": "[]",
+ "filters_json": "[[\"Expense\", \"expense_date\", \"Timespan\", \"this month\", false]]",
+ "function": "Sum",
+ "idx": 0,
+ "is_public": 1,
+ "is_standard": 1,
+ "label": "Expenses This Month",
+ "modified": "2026-12-18 00:30:00.000000",
+ "modified_by": "Administrator",
+ "module": "Waha",
+ "name": "Expenses This Month",
+ "owner": "Administrator",
+ "show_percentage_stats": 0,
+ "type": "Document Type"
+}

@@ -1,0 +1,50 @@
+{
+ "cards": [
+  {
+   "card": "Occupied Rooms"
+  },
+  {
+   "card": "Vacant Rooms"
+  },
+  {
+   "card": "Occupancy Rate"
+  },
+  {
+   "card": "Collected This Month"
+  },
+  {
+   "card": "Overdue Rent"
+  },
+  {
+   "card": "Expiring in 30 Days"
+  },
+  {
+   "card": "Open Maintenance"
+  },
+  {
+   "card": "Expenses This Month"
+  }
+ ],
+ "charts": [
+  {
+   "chart": "Occupancy by Building",
+   "width": "Half"
+  },
+  {
+   "chart": "Income vs Expenses by Building",
+   "width": "Half"
+  }
+ ],
+ "creation": "2026-12-18 00:30:00.000000",
+ "dashboard_name": "Manager Dashboard",
+ "docstatus": 0,
+ "doctype": "Dashboard",
+ "idx": 0,
+ "is_default": 0,
+ "is_standard": 1,
+ "modified": "2026-12-18 00:30:00.000000",
+ "modified_by": "Administrator",
+ "module": "Waha",
+ "name": "Manager Dashboard",
+ "owner": "Administrator"
+}
