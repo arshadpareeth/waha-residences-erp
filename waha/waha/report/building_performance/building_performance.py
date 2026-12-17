@@ -13,7 +13,10 @@ def execute(filters=None):
 
 	# get_list applies permissions: a manager only gets the buildings assigned to them.
 	buildings = frappe.get_list(
-		"Building", fields=["name", "building_name", "property_manager", "total_rooms"], order_by="name"
+		"Building",
+		filters={"name": filters.building} if filters.building else None,
+		fields=["name", "building_name", "property_manager", "total_rooms"],
+		order_by="name",
 	)
 	if not buildings:
 		return get_columns(), []

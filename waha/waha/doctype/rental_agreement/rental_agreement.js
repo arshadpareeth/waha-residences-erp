@@ -11,7 +11,24 @@ frappe.ui.form.on("Rental Agreement", {
 	},
 
 	refresh(frm) {
-		if (frm.doc.docstatus !== 1 || frm.doc.status === "Terminated") return;
+		if (frm.doc.docstatus !== 1) return;
+
+		// Opens the oldest instalment that is not fully paid (also for terminated agreements with arrears).
+		frm.add_custom_button(__("Record Payment"), () => {
+			frappe.db
+				.get_list("Rent Payment", {
+					filters: { rental_agreement: frm.doc.name, status: ["!=", "Paid"] },
+					fields: ["name"],
+					order_by: "due_date asc",
+					limit: 1,
+				})
+				.then((rows) => {
+					if (rows.length) frappe.set_route("Form", "Rent Payment", rows[0].name);
+					else frappe.msgprint(__("All instalments of this agreement are paid."));
+				});
+		}).addClass("btn-primary");
+
+		if (frm.doc.status === "Terminated") return;
 
 		frm.add_custom_button(__("Renew"), () => {
 			// Server builds the new draft (see make_renewal in rental_agreement.py).

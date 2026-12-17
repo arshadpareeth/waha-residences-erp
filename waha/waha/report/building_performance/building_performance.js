@@ -17,6 +17,12 @@ frappe.query_reports["Building Performance"] = {
 			default: frappe.datetime.month_end(),
 			reqd: 1,
 		},
+		{
+			fieldname: "building",
+			label: __("Building"),
+			fieldtype: "Link",
+			options: "Building",
+		},
 	],
 
 	formatter(value, row, column, data, default_formatter) {

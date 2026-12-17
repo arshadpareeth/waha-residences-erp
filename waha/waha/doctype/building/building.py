@@ -41,3 +41,13 @@ def update_total_rooms(building):
 	"""
 	total = frappe.db.count("Room", {"building": building})
 	frappe.db.set_value("Building", building, "total_rooms", total)
+
+
+@frappe.whitelist()
+def get_building_summary(building):
+	"""Figures for the Building form, taken from the Building Performance report (same numbers)."""
+	from waha.waha.report.building_performance.building_performance import execute
+
+	frappe.has_permission("Building", "read", building, throw=True)
+	_columns, data, *_rest = execute({"building": building})
+	return data[0] if data else {}
