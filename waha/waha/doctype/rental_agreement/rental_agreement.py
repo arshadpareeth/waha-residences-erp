@@ -4,7 +4,8 @@
 import frappe
 from frappe import _
 from frappe.model.document import Document
-from frappe.utils import add_months, flt, getdate, today
+from frappe.model.mapper import get_mapped_doc
+from frappe.utils import add_days, add_months, flt, getdate, today
 
 # How many months one instalment covers.
 MONTHS_PER_INSTALMENT = {"Monthly": 1, "Quarterly": 3, "Yearly": 12}
@@ -96,3 +97,24 @@ class RentalAgreement(Document):
 			{"rental_agreement": self.name, "amount_paid": 0, "due_date": [">", today()]},
 		)
 		frappe.db.set_value("Room", self.room, "status", "Available")
+
+
+@frappe.whitelist()
+def make_renewal(source_name):
+	"""Renew button: copy the agreement into a new draft for the next 12 months.
+
+	get_mapped_doc copies the fields (tenant, room, rent, frequency, deposit)
+	and postprocess sets what is different for the renewal.
+	"""
+
+	def postprocess(source, target):
+		target.renewed_from = source.name
+		target.start_date = add_days(source.end_date, 1)
+		target.end_date = add_days(add_months(target.start_date, 12), -1)
+
+	return get_mapped_doc(
+		"Rental Agreement",
+		source_name,
+		{"Rental Agreement": {"doctype": "Rental Agreement", "validation": {"docstatus": ["=", 1]}}},
+		postprocess=postprocess,
+	)

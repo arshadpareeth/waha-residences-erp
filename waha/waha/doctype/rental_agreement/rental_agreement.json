@@ -41,12 +41,13 @@
    "read_only": 1
   },
   {
-   "description": "Only Available or Reserved rooms are offered.",
+   "description": "Only Available or Reserved rooms are offered (a renewal keeps its room).",
    "fieldname": "room",
    "fieldtype": "Link",
    "in_list_view": 1,
    "label": "Room",
    "options": "Room",
+   "read_only_depends_on": "renewed_from",
    "reqd": 1,
    "search_index": 1
   },
