@@ -13,7 +13,7 @@ It replaces spreadsheets with one system for buildings, rooms, tenants, rental a
 
 ```bash
 cd ~/frappe-bench
-bench get-app <repo-url> --branch version-16      # or copy the app into apps/waha
+bench get-app https://github.com/arshadpareeth/waha-residences-erp.git --branch version-16      # or copy the app into apps/waha
 bench new-site waha.localhost                       # skip if the site already exists
 bench --site waha.localhost install-app waha
 bench --site waha.localhost migrate                 # syncs DocTypes, roles, reports, dashboards
