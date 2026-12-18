@@ -43,7 +43,7 @@ The password for every demo user is **`Waha@2026`**.
 
 Two buildings have a deliberate problem in the demo data, so the owner has something to find:
 - **WIC** (International City) has low occupancy, about 58%.
-- **WDP** (Deira Plaza) has the highest overdue rent, about AED 814k.
+- **WDP** (Deira Plaza) has the highest overdue rent, more than AED 800k.
 
 After logging in, open the desktop tile: **Owner Dashboard** for the owner, **Waha Residences** for a manager.
 
@@ -158,7 +158,7 @@ erDiagram
 ## 8. Known limitations
 
 - **No pro-rating:** the last instalment is a full period, even when the agreement ends mid-period.
-- **One payment date per instalment:** if an instalment is paid in parts, `payment_date` keeps the first payment date. "Collected this month" is based on that date. A production system would store each receipt separately (see Payment Entry below).
+- **One payment date per instalment:** if an instalment is paid in parts, only one `payment_date` is stored (*Mark as Fully Paid* sets it to today). "Collected this month" therefore counts the whole paid amount in the month of that date. A production system would store each receipt separately (see Payment Entry below).
 - **Security deposits** are recorded on the agreement, but their refund is not tracked.
 - **Maintenance restore** puts the room back to Occupied only for an *Active* agreement. A room with an expired but not checked-out agreement returns to Available.
 - **Tenant visibility:** a manager sees a tenant if the tenant has any agreement in the manager's buildings. A tenant who moved to another manager's building stays visible to the previous manager.
